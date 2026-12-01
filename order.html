@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Заказ — Cicaplast B5+</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="index.html">CICAPLAST</a>
+      <nav>
+        <a href="index.html">Главная</a> <a href="products.html">Продукты</a>
+        <a href="faq.html">Применение и FAQ</a> <a href="contacts.html">Контакты</a>
+        <a class="btn" href="order.html">Заказать</a>
+      </nav>
+    </header>
+    <section class="order" style="padding-top: 140px">
+      <div class="wrap">
+        <h2>Оформите заявку на Cicaplast B5+</h2>
+        <form class="form" id="form" novalidate>
+          <input id="name" placeholder="Ваше имя" autocomplete="name" required />
+          <input id="phone" placeholder="Телефон" autocomplete="tel" inputmode="tel" required />
+          <select id="product" aria-label="Товар"></select>
+          <input id="qty" type="number" min="1" max="99" value="1" aria-label="Количество" />
+          <div class="sum">Итого: <span id="total">0</span></div>
+          <button class="btn dark" type="submit">Отправить заявку</button>
+        </form>
+        <div class="ok" id="ok"></div>
+      </div>
+    </section>
+    <footer class="main">
+      <div class="wrap">
+        <div>
+          <a href="index.html">Главная</a> <a href="products.html">Продукты</a>
+          <a href="faq.html">Применение и FAQ</a> <a href="contacts.html">Контакты</a>
+          <a href="order.html">Заказ</a><br /><br />
+          <a href="mailto:hello@example.com">hello@example.com</a>
+          <a href="tel:+380000000000">+38 000 000 00 00</a>
+        </div>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

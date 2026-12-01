@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Главная — Cicaplast B5+</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="index.html">CICAPLAST</a>
+      <nav>
+        <a href="index.html" aria-current="page">Главная</a> <a href="products.html">Продукты</a>
+        <a href="faq.html">Применение и FAQ</a> <a href="contacts.html">Контакты</a>
+        <a class="btn" href="order.html">Заказать</a>
+      </nav>
+    </header>
+    <section class="hero">
+      <div>
+        <h1>Когда коже нужно успокоиться и восстановиться</h1>
+        <p>
+          La Roche-Posay Cicaplast Baume B5+ — мультивосстанавливающий бальзам с пантенолом 5%,
+          мадекассосидом и пребиотическим комплексом Трибиома. Без отдушек.
+        </p>
+        <a class="btn" href="order.html?p=baume">Заказать бальзам</a>
+        <a class="btn ghost" href="products.html">Вся линейка</a>
+        <p class="small">
+          Косметическое средство. Имеются противопоказания, перед применением проконсультируйтесь со
+          специалистом.
+        </p>
+      </div>
+      <div class="stage" id="stage">
+        <span class="big" aria-hidden="true">B5+</span>
+        <div class="tube3d">
+          <img data-photo src="img/tube.png" alt="La Roche-Posay Cicaplast Baume B5+" />
+        </div>
+      </div>
+    </section>
+
+    <div class="stats">
+      <div class="wrap">
+        <div><b data-to="5">0</b><span>% пантенола (витамина B5) в формуле</span></div>
+        <div><b data-to="14">0</b><span>состояний кожи, на которых тестировали бальзам</span></div>
+        <div><b data-to="0">0</b><span>отдушек в составе бальзама</span></div>
+        <div><b data-to="3">0</b><span>шага в ежедневном уходе</span></div>
+      </div>
+    </div>
+
+    <section id="how">
+      <div class="wrap">
+        <h2>Что внутри тюбика</h2>
+        <div class="tabs" role="tablist">
+          <button class="tab" role="tab" aria-selected="true" data-p="0">Трибиома</button>
+          <button class="tab" role="tab" aria-selected="false" data-p="1">Пантенол</button>
+          <button class="tab" role="tab" aria-selected="false" data-p="2">Мадекассосид</button>
+        </div>
+        <div class="panel on">
+          <div class="pct">B5+</div>
+          <div>
+            <h3>Трибиома</h3>
+            <p>
+              Пребиотический комплекс из сахаров, растительных экстрактов и ферментов. По данным
+              бренда, в тесте in vitro помогает сбалансировать микробиом ослабленной кожи.
+            </p>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="pct">5%</div>
+          <div>
+            <h3>Пантенол</h3>
+            <p>
+              Провитамин B5 успокаивает кожу и поддерживает барьерную функцию. Это увлажняющий
+              компонент: он помогает коже удерживать влагу.
+            </p>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="pct">Cica</div>
+          <div>
+            <h3>Мадекассосид</h3>
+            <p>
+              Активный компонент центеллы азиатской, поддерживает восстановление кожи. В формуле
+              также есть комплекс меди, цинка и марганца.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="barrier">
+      <div class="wrap">
+        <h2>Барьер кожи работает как кирпичная стена</h2>
+        <p>
+          Схема: когда барьер ослаблен, в нём появляются бреши. Нажмите кнопку и посмотрите, как
+          бальзам закрывает их.
+        </p>
+        <div class="wall" id="wall" aria-hidden="true"></div>
+        <div class="state">
+          <button class="btn dark" id="fixBtn" type="button">Нанести бальзам</button>
+          <p id="wallState" aria-live="polite">
+            Барьер ослаблен: кожа теряет влагу и реагирует на раздражители.
+          </p>
+        </div>
+        <p class="cap">Иллюстрация схематична и не показывает реальный результат применения.</p>
+      </div>
+    </section>
+
+    <section style="padding-top: 0">
+      <div class="wrap split">
+        <img
+          data-photo
+          src="img/routine.jpg"
+          alt="Сыворотка Cicaplast B5, бальзам Cicaplast Baume B5+ и Anthelios UVMune 400 SPF 50+"
+          loading="lazy"
+        />
+        <div>
+          <h2>Уход в три шага</h2>
+          <ol class="steps">
+            <li>
+              <b>1</b>
+              <div>
+                <h3>Успокоить</h3>
+                <p>
+                  Cicaplast B5 Serum: ультравосстанавливающая и увлажняющая сыворотка для
+                  ежедневного ухода.
+                </p>
+              </div>
+            </li>
+            <li>
+              <b>2</b>
+              <div>
+                <h3>Восстановить</h3>
+                <p>Cicaplast Baume B5+: бальзам с пантенолом 5% и мадекассосидом.</p>
+              </div>
+            </li>
+            <li>
+              <b>3</b>
+              <div>
+                <h3>Защитить</h3>
+                <p>
+                  Anthelios UVMune 400 SPF 50+: невидимый флюид без отдушек с защитой от UVB и UVA.
+                </p>
+              </div>
+            </li>
+          </ol>
+          <a class="btn dark mt-26" href="order.html?p=routine">Заказать комплект</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sit">
+      <div class="wrap">
+        <h2>Выберите ситуацию</h2>
+        <div class="chips">
+          <button class="chip" data-s="proc" aria-pressed="true">После процедур</button>
+          <button class="chip" data-s="dry" aria-pressed="false">Сухая кожа</button>
+          <button class="chip" data-s="lips" aria-pressed="false">Губы</button>
+          <button class="chip" data-s="wash" aria-pressed="false">Очищение</button>
+          <button class="chip" data-s="family" aria-pressed="false">Для семьи</button>
+        </div>
+        <div class="sit-out" id="sitOut" aria-live="polite"></div>
+        <p class="note">
+          Информация носит ознакомительный характер и не заменяет консультацию врача.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap split">
+        <div>
+          <h2>Пример из жизни</h2>
+          <p>
+            Бальзам Cicaplast Baume B5+ в руках пользователя до и после ухода. Это личный пример:
+            результат у каждого индивидуален и не является гарантией эффекта.
+          </p>
+          <a class="btn dark mt-20" href="products.html">Выбрать средство</a>
+        </div>
+        <img
+          data-photo
+          src="img/result.jpg"
+          alt="Фото пользователя до и после применения бальзама Cicaplast Baume B5+"
+          loading="lazy"
+        />
+      </div>
+    </section>
+    <footer class="main">
+      <div class="wrap">
+        <div>
+          <a href="index.html">Главная</a> <a href="products.html">Продукты</a>
+          <a href="faq.html">Применение и FAQ</a> <a href="contacts.html">Контакты</a>
+          <a href="order.html">Заказ</a><br /><br />
+          <a href="mailto:hello@example.com">hello@example.com</a>
+          <a href="tel:+380000000000">+38 000 000 00 00</a>
+        </div>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>
