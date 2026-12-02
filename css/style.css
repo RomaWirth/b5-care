@@ -202,7 +202,6 @@ nav a[aria-current="page"]:not(.btn) {
   position: absolute;
   font: 600 clamp(150px, 24vw, 360px)/1 var(--head);
   letter-spacing: -0.06em;
-  color: transparent;
   -webkit-text-stroke: 2px rgba(255, 255, 255, 0.16);
   user-select: none;
   pointer-events: none;
