@@ -169,17 +169,17 @@ nav a[aria-current="page"]:not(.btn) {
   }
 }
 
-/* ===== 6. ТЮБИК В HERO: PNG без фона, слегка наклонён ===== */
+/* ===== 6. ТЮБИК В HERO: PNG без фона, по центру сцены, слегка наклонён ===== */
 .stage {
   position: relative;
-  height: clamp(420px, 72vh, 600px);
+  height: clamp(460px, 78vh, 680px);
   display: grid;
   place-items: center;
 }
 .stage::before {
   content: "";
   position: absolute;
-  width: 70%;
+  width: 75%;
   aspect-ratio: 1;
   border-radius: 50%;
   background: radial-gradient(circle, rgba(60, 200, 192, 0.45), transparent 65%);
@@ -187,7 +187,7 @@ nav a[aria-current="page"]:not(.btn) {
 }
 .tube3d {
   position: relative;
-  height: 80%;
+  height: 94%; /* размер тюбика: больше число, крупнее тюбик */
   transform: rotate(-7deg);
 }
 .tube3d img {
@@ -196,30 +196,15 @@ nav a[aria-current="page"]:not(.btn) {
   max-width: none;
   filter: drop-shadow(0 50px 45px rgba(0, 0, 0, 0.5)) drop-shadow(0 0 60px rgba(60, 200, 192, 0.35));
 }
-
-/* ===== 6a. ГИГАНТСКОЕ «B5+» ЗА ТЮБИКОМ: сплошные крупные буквы ===== */
-.big {
-  position: absolute;
-  font: 600 clamp(190px, 26vw, 420px)/1 var(--head);
-  letter-spacing: -0.04em;
-  color: #2a86ad; /* запасной цвет, если градиент в тексте не поддерживается */
-  background: linear-gradient(180deg, #3aa6c9 0%, #1d6a93 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent; /* заливка берётся из градиента: буквы сплошные */
-  white-space: nowrap;
-  user-select: none;
-  pointer-events: none;
+@media (max-width: 820px) {
+  .tube3d {
+    height: 88%;
+  }
 }
-/* текст слева всегда поверх букв */
+/* текст слева всегда поверх сцены */
 .hero > div:first-child {
   position: relative;
   z-index: 2;
-}
-@media (max-width: 820px) {
-  .big {
-    font-size: clamp(150px, 42vw, 300px);
-  }
 }
 
 /* ===== 6b. ПУЗЫРЬКИ: медленно поднимаются за тюбиком (создаются в JS) ===== */
