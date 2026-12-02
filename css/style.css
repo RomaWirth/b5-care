@@ -188,7 +188,6 @@ nav a[aria-current="page"]:not(.btn) {
 .tube3d {
   position: relative;
   height: 94%; /* размер тюбика: больше число, крупнее тюбик */
-  transform: rotate(-7deg);
 }
 .tube3d img {
   height: 100%;
